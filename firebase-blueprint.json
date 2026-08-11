@@ -1,0 +1,22 @@
+{
+  "entities": {
+    "verses": {
+      "title": "Verse",
+      "description": "Bhagavad Gita Verses stored persistently in Cloud Firestore across deployments",
+      "properties": {
+        "chapter": { "type": "number" },
+        "verseNumber": { "type": "number" },
+        "sanskritDevanagari": { "type": "string" },
+        "sanskritTransliteration": { "type": "string" },
+        "sanskritTelugu": { "type": "string" },
+        "englishTranslation": { "type": "string" },
+        "teluguTranslation": { "type": "string" },
+        "englishPracticalExplanation": { "type": "string" },
+        "teluguPracticalExplanation": { "type": "string" },
+        "englishRealWorldApplication": { "type": "string" },
+        "teluguRealWorldApplication": { "type": "string" },
+        "problemTags": { "type": "array", "items": { "type": "string" } }
+      }
+    }
+  }
+}

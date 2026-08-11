@@ -1,0 +1,42 @@
+{
+  "app_title": "భగవద్గీత జీవన మార్గదర్శి",
+  "app_subtitle": "ఆధునిక సమస్యలకు ప్రాచీన దివ్య మార్గదర్శనం",
+  "search_placeholder": "సమస్యను లేదా పదాన్ని సెర్చ్ చేయండి (ఉదా: ఆందోళన, కెరీర్, ఏకాగ్రత)...",
+  "select_emotion": "మీరు ఎదుర్కొంటున్న మానసిక లేదా సవాలును ఎంచుకోండి",
+  "practical_application": "ఆధునిక జీవితంలో ప్రత్యక్ష అనువర్తనం",
+  "why_it_matters": "నేటి జీవితంలో దీని ప్రాముఖ్యత",
+  "sanskrit_sloka": "సంస్కృత శ్లోకం",
+  "literal_translation": "అక్షరార్థము",
+  "language_toggle": "English",
+  "current_language": "తెలుగు",
+  "tabs": {
+    "problem_solver": "సమస్యల పరిష్కారం",
+    "verse_explorer": "శ్లోకాల అన్వేషణ",
+    "chapters": "18 అధ్యాయాలు",
+    "ai_counselor": "AI గీతా మార్గదర్శి",
+    "code_deliverables": "బ్యాకెండ్ & ఫ్రంట్ఎండ్ కోడ్",
+    "saved": "సేవ్ చేసిన శ్లోకాలు"
+  },
+  "problems": {
+    "anxiety": "ఆందోళన & అతి ఆలోచన",
+    "anger": "కోపం & ఆవేశం",
+    "career_confusion": "కెరీర్ అయోమయం",
+    "focus": "ఏకాగ్రత లోపం",
+    "burnout": "అలసట & ఒత్తిడి",
+    "self_doubt": "ఆత్మసందేహం",
+    "grief_loss": "దుఃఖం & నష్టం",
+    "attachment": "అతి అనుబంధం",
+    "fear": "ఓటమి భయం"
+  },
+  "actions": {
+    "listen": "శ్లోకం వినండి",
+    "bookmark": "సేవ్ చేయి",
+    "bookmarked": "సేవ్ ఐంది",
+    "journal": "నోట్ రాయండి",
+    "copy": "కాపీ చేయి",
+    "copied": "కాపీ ఐంది!",
+    "share": "షేర్ చేయి",
+    "ask_counselor": "గీతా మార్గదర్శిని అడగండి",
+    "view_deliverables": "ఆర్కిటెక్చర్ కోడ్ చూడండి"
+  }
+}

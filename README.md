@@ -1,11 +1,34 @@
-<div align="center">
+# Bhagavad Gita Life Guide - భగవద్గీత జీవన మార్గదర్శి
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Bhagavad Gita Wisdom, Verse Search, Problem Solver, Audio Recitation & AI Life Counselor in English and Telugu.
 
-  <h1>Built with AI Studio</h2>
+---
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+## 📄 Local Setup Instructions
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+A complete setup guide has been saved in [`LOCAL_SETUP_GUIDE.md`](./LOCAL_SETUP_GUIDE.md).
 
-</div>
+### Quick Start Commands:
+
+1. **Install dependencies**:
+   ```bash
+   npm install
+   ```
+
+2. **Configure `.env`**:
+   Create a `.env` file from `.env.example` and add your `GEMINI_API_KEY`:
+   ```env
+   GEMINI_API_KEY=your_gemini_api_key_here
+   ```
+
+3. **Start Development Server**:
+   ```bash
+   npm run dev
+   ```
+
+4. **Access in Browser**:
+   Open [http://localhost:3000](http://localhost:3000)
+
+---
+
+For full step-by-step instructions, troubleshooting, and production deployment notes, view [`LOCAL_SETUP_GUIDE.md`](./LOCAL_SETUP_GUIDE.md).

@@ -1,0 +1,6 @@
+{
+  "name": "Bhagavad Gita Life Guide",
+  "description": "Bilingual (English & Telugu) practical Bhagavad Gita application using ancient wisdom to solve modern life problems with Spring Boot & React Native reference architectures.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

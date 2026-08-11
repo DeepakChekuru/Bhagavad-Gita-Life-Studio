@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Plus Jakarta Sans', 'Anek Telugu', system-ui, sans-serif;
+  }
+}
+
+.font-serif-sacred {
+  font-family: 'Cinzel', Georgia, serif;
+}
+
+.font-telugu {
+  font-family: 'Anek Telugu', sans-serif;
+}
+
+/* Custom scrollbars and Natural Tones accents */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #F7F3EA;
+}
+::-webkit-scrollbar-thumb {
+  background: #D47A2B;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #B35E17;
+}

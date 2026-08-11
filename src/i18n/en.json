@@ -1,0 +1,42 @@
+{
+  "app_title": "Bhagavad Gita Life Guide",
+  "app_subtitle": "Practical Ancient Wisdom for Modern Solutions",
+  "search_placeholder": "Search by emotion, problem (e.g., anxiety, career, focus) or verse...",
+  "select_emotion": "Select Your Emotional or Life Challenge",
+  "practical_application": "Real-World Modern Application",
+  "why_it_matters": "Why It Matters Today",
+  "sanskrit_sloka": "Sanskrit Sloka",
+  "literal_translation": "Literal Translation",
+  "language_toggle": "తెలుగు",
+  "current_language": "English",
+  "tabs": {
+    "problem_solver": "Problem Solver",
+    "verse_explorer": "Verse Explorer",
+    "chapters": "18 Chapters",
+    "ai_counselor": "AI Gita Counselor",
+    "code_deliverables": "Backend & Frontend Code",
+    "saved": "Saved Verses & Notes"
+  },
+  "problems": {
+    "anxiety": "Anxiety & Overthinking",
+    "anger": "Anger & Frustration",
+    "career_confusion": "Career Confusion",
+    "focus": "Distraction & Focus",
+    "burnout": "Burnout & Fatigue",
+    "self_doubt": "Self-Doubt",
+    "grief_loss": "Grief & Loss",
+    "attachment": "Toxic Attachment",
+    "fear": "Fear of Failure"
+  },
+  "actions": {
+    "listen": "Listen Sloka",
+    "bookmark": "Save Verse",
+    "bookmarked": "Saved",
+    "journal": "Add Note",
+    "copy": "Copy Verse",
+    "copied": "Copied!",
+    "share": "Share",
+    "ask_counselor": "Ask Gita Counselor",
+    "view_deliverables": "View Architecture Code"
+  }
+}
